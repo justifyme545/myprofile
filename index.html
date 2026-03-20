@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyPortfolio</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+     .navbar{
+        background-color: rgba(0, 23, 128, 0.719);
+        margin: 10px;
+        padding: 20px;
+         margin-bottom: 0%;
+         position: sticky;
+         z-index: 1;
+         top: 0;
+
+     }
+     .navbar ul{
+        display: flex;
+         border-bottom: 3px solid goldenrod;
+         padding:5px;
+       
+        
+        
+     }
+     .navbar ul li{
+        margin: auto;
+     }
+     li{
+        list-style-type: none;
+        cursor: pointer;
+        color: white;
+        font-weight: 500;
+        border-bottom: 2px  solid whitesmoke;
+        
+        
+     }
+     .home{
+        color: blue !important;
+     }
+     li:hover{
+        border-bottom: 5px solid royalblue;
+        color: blanchedalmond;
+     }
+     .j{
+        padding: 5px;
+        color: white;
+        font-weight: 500 solid;
+     }
+     .hire{
+        background-color: blue;
+        padding: 10px;
+        border: none;
+        border-radius: 20px;
+     }
+     .hire:hover{
+        background-color: blanchedalmond;
+        color: peru;
+        cursor: pointer;
+     }
+    
+     .intro{
+       display: flex;
+       flex-direction: row;
+      margin: 10px;
+       background: rgb(36, 10, 47);
+       backdrop-filter: blur(10px);
+       align-items: center;
+       clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+       box-shadow: rgba(50, 50, 93, 0.25) 0px 6px 12px -2px, rgba(0, 0, 0, 0.3) 0px 3px 7px -3px;
+       
+     }
+     img{
+        float:inline-end;
+        width: 25%;
+        border-radius: 50%;
+        
+       
+     }
+.intro p {
+margin: 10px;
+color: blue;
+ 
+
+
+
+}
+    h2{
+        margin: 10px;
+        color: white;
+    } 
+     .blubtn{
+        background-color: blue;
+        padding: 10px;
+        border: none;
+        border-radius: 10px;
+     }
+     .blubtn:hover{
+        background-color: whitesmoke;
+        color: black;
+        cursor: pointer;
+     }
+     .whtbtn{
+        background-color:white;
+        padding: 10px;
+        border: none;
+        border-radius: 10px;
+     }
+     .whtbtn:hover{
+        background-color: black;
+        color: whitesmoke;
+        cursor: pointer;
+     }
+     .mainContainer  {
+        background-color: gray;
+        color: white;
+        margin: 20px;
+        height: 30vh;
+        top: 0;
+        clip-path: polygon(0 0, 100% 0, 50% 100%, 0 100%, 0% 50%);
+        box-shadow: rgba(50, 50, 93, 0.25) 0px 6px 12px -2px, rgba(0, 0, 0, 0.3) 0px 3px 7px -3px;
+
+     }
+     .mainContainer h4{
+        margin: 20px;
+        padding: 15px;
+     }
+     .mainContainer p{
+        margin: 20px;
+        letter-spacing: 0.2;
+        line-height: 1.9rem;
+        
+     }
+     .projectimg{
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        flex-wrap:wrap;
+        padding: 20px;
+        box-shadow: rgba(50, 50, 93, 0.25) 0px 6px 12px -2px, rgba(0, 0, 0, 0.3) 0px 3px 7px -3px;
+
+      
+       
+     }
+     .gallery-item{
+        flex:1;
+        max-width: 400px;
+        text-align: center;
+     }
+     .gallery-item img{
+        width: 100%;
+        height: auto;
+        border-radius: 8px;
+     }
+     .sample{
+        background-color: rgba(0, 0, 0, 0.137);
+        color: plum;
+        margin: 20px;
+        text-align: center;
+     }
+     .vproject{
+        color: blue;
+        border: none;
+        cursor: pointer;
+        margin-left: 600px;
+        margin-top: 10px;
+        
+
+       
+     }
+     .vproject:hover{
+        background-color: goldenrod;
+        color: white;
+        border-radius: 25%;
+     }
+     .myskills{
+        display: flex;
+        margin: 10px;
+        background-color:gray ;
+        
+     }
+     .myskills > div{
+        padding: 20px;
+     }
+     .h{
+        background-color: red;
+        height: 4vh;
+        margin: 2px;
+
+     }
+
+     .c{
+        background-color: blue;
+        height: 4vh;
+        margin: 2px;
+     }
+
+     .J{
+        background-color:yellow;
+        height: 4vh;
+        margin: 2px;
+     }
+     .r{
+        background-color:aqua;
+        height: 4vh;
+        margin: 2px;
+     }
+     .n{
+        background-color: green;
+        height: 4vh;
+        margin: 2px;
+     }
+     .m{
+        background-color: rgba(0, 128, 0, 0.76);
+        height: 4vh;
+        margin: 2px;
+     }
+     .contact-label{
+        background-color: white;
+        margin-left: 20px;
+        height: 4vh;
+        display: flex;
+        flex-direction: column;
+        width: 30%;
+        margin-top: 20px;
+        padding: 10px;
+        
+     }
+     .name{
+        padding: 20px;
+        text-align: center;
+       
+     }
+     .message{
+        padding: 20px;
+        text-align: center;
+       
+     }
+     footer{
+        
+        margin-top: 270px;
+        height: 40vh;
+         background-color: powderblue;
+         box-shadow: rgba(50, 50, 93, 0.25) 0px 6px 12px -2px, rgba(0, 0, 0, 0.3) 0px 3px 7px -3px;
+     }
+     .contact{
+        margin: auto;
+        background-color: bisque;
+        box-shadow: rgba(50, 50, 93, 0.25) 0px 6px 12px -2px, rgba(0, 0, 0, 0.3) 0px 3px 7px -3px;
+        width: 20%;
+        padding: 10px;
+        height: 10vh;
+        font-style: italic;
+     }
+     .msg{
+        background-color: blue;
+        text-align: center;
+        width: 100%;
+        padding: 10px;
+        cursor: pointer;
+     }
+     .msg:hover{
+        background-color: white;
+        color: black;
+
+     }
+     
+     @media (max-width: 768px) {
+
+  .navbar ul {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .intro {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .vproject {
+    margin-left: 0;
+  }
+
+  .myskills {
+    flex-direction: column;
+  }
+
+  .contact {
+    width: 90%;
+  }
+}
+
+
+</style>
+</head>
+<body>
+
+   <nav class="navbar">
+    <ul>
+<h4 class="j"> Justice Jnr</h4>
+    <li class="home"><a href="#">Home</a></li>
+    <li>About</li>
+    <li>Projects</li>
+    <li>Skills</li>
+    <li>Contact</li>
+    <button class="hire"> Hire Me </button>
+</ul>
+ </nav> 
+ <div class="intro">
+    <div>
+    <p>Hi i'm Justice Jnr</p>
+    <h2>full-Stack Web Developer</h2>
+    <p>i build modern and responsive web application</p>
+    <div class="view">
+    <button class="blubtn">View My Work</button>
+    <button class="whtbtn">View My CV</button>
+</div>
+    </div>
+    <div>
+        <img src="justice.jpg" alt="profile pics">
+    </div>
+</div>
+
+  <main class="mainContainer">
+    <h4>About Me</h4>
+    <pre>
+    <p>I'm  a skilled full-stack developer with experience in building high<br> quality web applications.I specialize in both front-end and back-end.<br>delivering efficient and scalable solutions.</p>
+    <h6>Latest Projects</h6>
+    <small>Some Of My Recent Projects</small> 
+
+    </main>
+        <section>
+            <div class="sample"> 
+            <h4>Latest Projects</h4>
+            <p>Some Of My Recent Works</p>
+            </div>
+            <div class="projectimg">
+            <div class="gallery-item">  
+         <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHZzHQHE1ctxxAOQZZVo_LAYroNSikVcoaIw&s" alt="e-commerce screenshot" width="400" height="200">
+         <h4 > E- commerce platform</h4>
+         <p class="imgwriteup">React.Node.js</p>
+        </div>
+        <div class="gallery-item">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHZzHQHE1ctxxAOQZZVo_LAYroNSikVcoaIw&s" alt="e-commerce screenshot" width="400" height="200">
+        <h4 class="imgwriteup"> Task Management App</h4>
+         <p class="imgwriteup">Vue.js.Firebase</p>
+         </div>
+         <div class="gallery-item">
+         <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHZzHQHE1ctxxAOQZZVo_LAYroNSikVcoaIw&s" alt="e-commerce screenshot" width="400" height="200">
+         <h4 class="imgwriteup"> Finance Dashboard</h4>
+         <p class="imgwriteup">Next.js.MongoDB</p>
+         </div>
+         </div>
+         <div>
+    </div>
+    <button class="vproject"> View All Projects</button>
+    </section>
+    <h3> Technologies i work with</h3>
+<section class="myskills">
+    <div class="h">HTML</div>
+    <div class="c">CSS</div>
+    <div class="J">Javascript</div>
+    <div class="r">React</div>
+    <div class="n">Node.js</div>
+    <div class="m">MongoDB</div>
+    <div class="contact-label">
+    <h3> Get in touch</h3>
+    <p>feel free to reach out to me</p>
+    <input class="name" type="text" value="Your Name">
+     <input class="name"type="email" value="Your email">
+     <textarea class="message"id="message">enter your message</textarea>
+     <button class="msg"> send message</button>
+     </div>
+</section>
+
+<footer>
+    <div>
+    <h4 class="contact">get in touch</h4>
+    <p  class="contact">email:justicefest@gmail.com</p>
+     <p class="contact">phone:+2348066227971</p>
+     </div>
+</footer>  
+
+
+  
+</body>
+</html>
